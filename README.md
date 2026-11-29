@@ -24,7 +24,6 @@ The site is plain HTML and CSS. There is no build step in this repository. GitHu
 | `ss-default.css` | The stylesheet for the genre pages. |
 | `contempworks/` | Contemporary (20th/21st-century) classical works, by composer. See below. |
 | `update.sh` | Imports the latest `contempworks` pages and publishes the site. See below. |
-| `README.markdown` | An old placeholder README. This file replaces it. |
 
 ### Genre pages
 
@@ -35,7 +34,7 @@ The genre pages in the repository root are edited by hand. Each page is a simple
 This directory holds the contemporary classical catalogue:
 
 - `composerlist.html` – the alphabetical index of composers, with A–Z anchors.
-- One page per composer, for example `nonoluigi.html`. The file name is the surname followed by the given names, in lower case, without accents, with spaces replaced by hyphens.
+- One page per composer, for example `nonoluigi.html` or `allende-blinjuan.html`. The file name is the surname followed directly by the given names (no separator), in lower case, without accents. Spaces inside a multi-word surname or given name become hyphens.
 - `list.css` and `composer.css` – the stylesheets for the index and for the composer pages.
 
 **Do not edit these pages by hand.** They are generated from XML data by the separate `contempworks` project. That project is expected to be checked out next to this one, at `../contempworks`. Its `generate.py` script writes the HTML into `../contempworks/generated/`. Refer to that project's README for the data format and the generator.
