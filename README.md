@@ -21,14 +21,14 @@ The site is plain HTML and CSS. There is no build step in this repository. GitHu
 | `jazz-world-acoustic.html` | Jazz, world and acoustic CDs. |
 | `pop-mainstream.html` | Pop and mainstream CDs. |
 | `soundtracks.html` | Soundtrack CDs. |
-| `ss-default.css` | The stylesheet for the genre pages. |
+| `genre.css` | The stylesheet for the genre pages. |
 | `contempworks/` | Contemporary (20th/21st-century) classical works, by composer. See below. |
 | `check-links.py` | Checks local links, anchors, duplicate ids and orphaned composer pages. |
 | `update.sh` | Imports the latest `contempworks` pages and publishes the site. See below. |
 
 ### Genre pages
 
-The genre pages in the repository root are edited by hand. Each page is a simple list of recordings and uses `ss-default.css`.
+The genre pages in the repository root are edited by hand. Each page is a simple list of recordings and uses `genre.css`.
 
 ### `contempworks/`
 
