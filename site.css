@@ -1,5 +1,5 @@
 /* Stylesheet for the root pages (contempworks/ has its own). Derived from the SeeSkin TWiki theme (2003). */
-:root { color-scheme: light dark; }
+:root { color-scheme: light dark; --muted: #5c5c63; }
 body {
     margin: 0;
     font-family: Georgia, "Times New Roman", serif;
@@ -19,10 +19,12 @@ h3 { font-size: 1.25rem; }
 a { color: #1a4fa0; text-decoration: none; }
 a:hover, a:focus-visible { text-decoration: underline; }
 ol, ul { text-align: left; }
+cd-year { color: var(--muted); }
 .entries { list-style: none; margin: 0.75em 0; padding: 0; }
 .entries > li { margin-block: 0.35em; padding-left: 1.5em; text-indent: -1.5em; }
 .entries > li > ol { margin-block: 0.25em; text-indent: 0; }
 @media (prefers-color-scheme: dark) {
+    :root { --muted: #a3a3ab; }
     body { background: #16171a; color: #e8e6e1; }
     a { color: #8ab4f8; }
 }
