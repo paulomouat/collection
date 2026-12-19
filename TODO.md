@@ -1,0 +1,265 @@
+# TODO: review of guessed tagging
+
+Notes on the `cd-*` tags added to the root pages. Every item below is a guess or a known weak spot. Nothing here is verified against the CDs. Tick an item off once it has been checked and, if needed, corrected in the HTML.
+
+## 1. Band or performer? (non-classical pages)
+
+On the non-classical pages the first field is tagged `cd-performer` if it is on a list of personal names I recognised, otherwise `cd-band`. These names are tagged `cd-band` by default but may be solo artists, aliases or duos, so they may belong in `cd-performer`:
+
+- [ ] 0/R (experimental-microsound)
+- [ ] Aleph-1 (experimental-microsound)
+- [ ] Amantra (experimental-microsound)
+- [ ] Amplifier Machine (experimental-microsound)
+- [ ] Arecibo (industrial-heavy-darkwave-ambient)
+- [ ] Atrium Carceri (industrial-heavy-darkwave-ambient)
+- [ ] Autistici (experimental-microsound)
+- [ ] Binmatu (experimental-microsound)
+- [ ] Click Click (industrial-heavy-darkwave-ambient)
+- [ ] Comet (industrial-heavy-darkwave-ambient)
+- [ ] Concept 1 (techno-dance)
+- [ ] Coph Nia (industrial-heavy-darkwave-ambient)
+- [ ] Dancing Fantasy (electronic-instrumental)
+- [ ] Dead Voices On Air (industrial-heavy-darkwave-ambient)
+- [ ] Desiderii Marginis (industrial-heavy-darkwave-ambient)
+- [ ] Double Fantasy (electronic-instrumental)
+- [ ] Download (industrial-heavy-darkwave-ambient)
+- [ ] Elektric Music (electronic-instrumental)
+- [ ] Emptyset (experimental-microsound)
+- [ ] Farmers Manual (experimental-microsound)
+- [ ] Goem (experimental-microsound)
+- [ ] Herbst9 (industrial-heavy-darkwave-ambient)
+- [ ] Hilt (industrial-heavy-darkwave-ambient)
+- [ ] Hum Projimo (industrial-heavy-darkwave-ambient)
+- [ ] Hymns of the Worlock (industrial-heavy-darkwave-ambient)
+- [ ] I.S.O. (experimental-microsound)
+- [ ] Island People (experimental-microsound)
+- [ ] Isolat Pattern (experimental-microsound)
+- [ ] JPLS (techno-dance)
+- [ ] Komet (experimental-microsound)
+- [ ] Krop-erom (industrial-heavy-darkwave-ambient)
+- [ ] Manufacture (industrial-heavy-darkwave-ambient)
+- [ ] Megabyte (electronic-instrumental)
+- [ ] Microstoria (experimental-microsound)
+- [ ] Mind Over Matter (electronic-instrumental)
+- [ ] Mingle (experimental-microsound)
+- [ ] Motion (experimental-microsound)
+- [ ] Mural (experimental-microsound)
+- [ ] Non (industrial-heavy-darkwave-ambient)
+- [ ] Ohgr (industrial-heavy-darkwave-ambient)
+- [ ] Opiate (experimental-microsound)
+- [ ] Organisation (electronic-instrumental)
+- [ ] Pact Systems (experimental-microsound)
+- [ ] Pjusk (experimental-microsound)
+- [ ] Plaster (experimental-microsound)
+- [ ] Produkt (experimental-microsound)
+- [ ] Propeller Island (electronic-instrumental)
+- [ ] Psychophysicist (industrial-heavy-darkwave-ambient)
+- [ ] Seti (experimental-microsound)
+- [ ] Shuttle 358 (experimental-microsound)
+- [ ] Signal (experimental-microsound)
+- [ ] Sigur Rós (industrial-heavy-darkwave-ambient)
+- [ ] Software (electronic-instrumental)
+- [ ] Suuri Shamaani (industrial-heavy-darkwave-ambient)
+- [ ] Tamas Laboratorium (electronic-instrumental)
+- [ ] Tarentel (industrial-heavy-darkwave-ambient)
+- [ ] Tol (experimental-microsound)
+- [ ] Tonart (electronic-instrumental)
+- [ ] Ujif_notfound (experimental-microsound)
+- [ ] VHF (experimental-microsound)
+- [ ] Voice Crack (experimental-microsound)
+
+The remaining `cd-band` names (probably right, but check):
+
+- [ ] A Cryo Chamber Collaboration
+- [ ] ANBB (Alva Noto + Blixa Bargeld)
+- [ ] Blue Chip Orchestra
+- [ ] Central Europe Performance
+- [ ] Cocteau Twins
+- [ ] Coil
+- [ ] Covenant
+- [ ] Cyclo
+- [ ] Cyclo (Ryoji Ikeda & Carsten Nicolai)
+- [ ] Dead Can Dance
+- [ ] Delerium
+- [ ] Einstürzende Neubauten
+- [ ] Explosions in the Sky
+- [ ] Fly Pan Am
+- [ ] Front 242
+- [ ] Front Line Assembly
+- [ ] Front Line Assembly & Bill Leeb & friends & company
+- [ ] Frozen Rabbit (Phil Western + Tim Hill)
+- [ ] Grid
+- [ ] Jakino's 7th World
+- [ ] Kraftwerk
+- [ ] Laibach
+- [ ] Leftfield
+- [ ] Los Fronterizos
+- [ ] Mogwai
+- [ ] Mr. Bungle
+- [ ] Nine Inch Nails
+- [ ] Not Breathing
+- [ ] Oliver Shanti & Friends
+- [ ] Oliver Shanti & Friends (Inkarnation)
+- [ ] Orbital
+- [ ] Ozric Tentacles
+- [ ] Pan Sonic
+- [ ] Panasonic
+- [ ] Polwechsel
+- [ ] Quartet (Otomo Yoshihide, Alex Dörner, Sachiko M, Martin Brandlmayr)
+- [ ] Rammstein
+- [ ] Richard Wahnfried
+- [ ] SPK
+- [ ] Skinny Puppy
+- [ ] Stars of the Lid
+- [ ] System 7
+- [ ] Tangerine Dream
+- [ ] The Alan Parsons Project
+- [ ] The Art of Noise
+- [ ] The Cramps
+- [ ] The Hafler Trio
+- [ ] The Orb
+- [ ] The Shamen
+- [ ] The Tear Garden
+- [ ] The Young Gods
+- [ ] This Mortal Coil
+- [ ] Tri Atma
+- [ ] Type O Negative
+- [ ] U96
+- [ ] Underworld
+- [ ] Urban Sax
+- [ ] Utah Saints
+- [ ] Velvet Revolver
+- [ ] Zoviet France
+
+## 2. Ensemble or performer? (classical pages)
+
+A name is `cd-ensemble` if it contains a word such as Ensemble, Quartet, Orchestra, Consort, Choir or Voices, or if it is on a list of group names I recognised. Anything else is `cd-performer`. Groups I did not recognise are therefore tagged as performers.
+
+Tagged `cd-performer` on the classical pages but possibly groups (single words or names starting with an article):
+
+- [ ] Bowman
+- [ ] Caudle
+- [ ] Chance
+- [ ] Covey-Crump
+- [ ] King
+- [ ] Kirkby
+- [ ] Nelson
+- [ ] O'Gorman
+- [ ] Potter
+- [ ] Ryan
+
+All `cd-ensemble` tags (check that each is a group, not a person):
+
+- [ ] Accordone
+- [ ] Adiastema
+- [ ] Alban Berg Quartett
+- [ ] Alla Francesca
+- [ ] Amadeus Quartet
+- [ ] Anima Eterna
+- [ ] Anima Eterna Brugge
+- [ ] Anonymous 4
+- [ ] Armonico Tributo Austria
+- [ ] Ars Antiqua Austria
+- [ ] Belcea Quartet
+- [ ] Benediktineabtei Münsterschwarzach
+- [ ] Binchois Consort
+- [ ] Capella Cracoviensis
+- [ ] Capella Sancti Michaelis
+- [ ] Capilla Flamenca
+- [ ] Cappella Mediterranea
+- [ ] Choeur de Chambre de Namur
+- [ ] Choeurs de la Basilique de Cacorro
+- [ ] Clematis
+- [ ] Clemencic Consort
+- [ ] Currende Consort
+- [ ] Daidalos Ensemble
+- [ ] Diabolus in Musica
+- [ ] Discantus
+- [ ] Doulce Memoire
+- [ ] Doulce Mémoire
+- [ ] Egidius Kwartet & College
+- [ ] El Cortesano
+- [ ] Emerson String Quartet
+- [ ] Ensemble Aurora
+- [ ] Ensemble Celadon
+- [ ] Ensemble Céladon
+- [ ] Ensemble Discantus
+- [ ] Ensemble Dragma
+- [ ] Ensemble Gilles Binchois (pack 2CD)
+- [ ] Ensemble La Fenice
+- [ ] Ensemble Masques
+- [ ] Ensemble Modern
+- [ ] Ensemble Organum
+- [ ] Ensemble Perceval
+- [ ] Ensemble Plus Ultra
+- [ ] Ensemble de Caelis
+- [ ] Ferrara Ensemble
+- [ ] Festetics Quartet
+- [ ] Gabrieli Consort & Players
+- [ ] Gli Incogniti
+- [ ] Gothic Voices
+- [ ] Hagen Quartett
+- [ ] Huelgas Ensemble
+- [ ] I Cantori Gregoriani
+- [ ] La Caccia
+- [ ] La Fenice
+- [ ] La Gaia Scienza
+- [ ] La Grande Chapelle
+- [ ] La Morra
+- [ ] La Reverdie
+- [ ] Le Miroir de Musique
+- [ ] Le Poème Harmonique
+- [ ] Le miroir de musique
+- [ ] Les Arts Florissants
+- [ ] Lingua Franca
+- [ ] London Symphony Orchestra
+- [ ] Mala Punica
+- [ ] Melos Quartett
+- [ ] Millenarium
+- [ ] Musica Antiqua Köln
+- [ ] Musica Ficta
+- [ ] Musica Nova
+- [ ] Musicke & Mirth
+- [ ] Odhecaton
+- [ ] Orchestra Barocca della Civica Scuola di Musica di Milano
+- [ ] Organum
+- [ ] Red Byrd
+- [ ] Rustavi Choir
+- [ ] Schola Antiqua
+- [ ] Schola Gregoriana of Cambridge
+- [ ] Schola Stralsundensis
+- [ ] Sequentia
+- [ ] Syntagma Amici
+- [ ] Tetraktys
+- [ ] The Academy of Ancient Music
+- [ ] The Attaignant Consort
+- [ ] The Consort of Musicke
+- [ ] The Dufay Collective
+- [ ] The English Baroque Soloists
+- [ ] The English Concert
+- [ ] The Harmonic Choir
+- [ ] The Hilliard Ensemble
+- [ ] The Medieval Ensemble of London
+- [ ] The choir of Westminster Cathedral
+- [ ] The early music consort of London
+- [ ] Theatre of Voices
+- [ ] Triburtina Ensemble
+- [ ] Trio Dali
+- [ ] Vox Luminis
+- [ ] Wiener Philharmoniker
+- [ ] Winchester Cathedral Choristers
+
+## 3. Other guesses and known problems
+
+- [ ] **Titles that contain commas.** The title (`cd-name`) is the second field, or the first in the "Various composers" sections. It continues over following fields only if they start with a digit or a lowercase letter, or while a parenthesis is open. Titles such as `Minnesänger, Troubadours, Trouvères` may still be cut short, and the leftover words tagged as performers. About 40 entries. I fixed 24 by hand in `alpha-label.html`, `jordi-savall.html` and `medieval-renaissance.html`, and there may be more.
+- [ ] **Title-first entries outside the "Various composers" sections.** These have a performer tagged as the title. I found and fixed `Mirangula - Georgian folk songs` and `Misa Criolla - Misa Flamenca` on `jazz-world-acoustic.html`. There may be others.
+- [ ] **Composer first in the "Various composers" sections.** I fixed `Anthonius Divitis/Antoine de Févin` and `Guillaume IX d'Aquitaine`. Other entries may have a composer where I tagged the title.
+- [ ] **Composer or title?** On the classical pages the first field before the title is tagged `cd-composer`. `Perotin` (no title, only an ensemble) was fixed by hand. `Music By Bach's Students` lists its composers after the title (`Kirnberger/Goldberg/…`), which I tagged `cd-composer`.
+- [ ] **Entries with no label in the text.** `The play of Daniel, The Dufay Collective, HMU 907479` has a catalogue number but no label, so there is no `cd-label`.
+- [ ] **Label or catalogue prefix?** Where a label name repeats in front of its own number, the name is also part of the catalogue number: `Kvitnu` / `Kvitnu 58`, `Line` / `Line 064`, `Mego`, `Dorobo`, `Neos`, `Minus`, `Ash International` / `Ash 1.7`, `Hat Hut` / `ezz-thetics 1016`. Other labels were split by a rule (the first all-caps or numeric word starts the catalogue number), for example `Alia Vox AV 9812`, `Astree Naive ES 9931`, `Opus 111 OPS 30-102`. Check any entry where the label looks wrong.
+- [ ] **Labels mis-tagged as performers.** `Touch`, `Mute`, `Staalplaat`, `Shitkatapult`, `Retortae` and a few more were fixed. Look for others.
+- [ ] **Missing commas in the data.** `Kraftwerk, Tour de France Soundtracks, Astralwerks, ASW 91708-2 2003` has no comma before the year. `Harmonia Mundi HMX 2907160.64,  1995, 1997` has a double space.
+- [ ] **Two-year entries.** `1984, 1999` is one `cd-year` tag where I assumed recording and release years. Check for entries where the first number is really a catalogue number.
+- [ ] **Entries left untagged.** `V/A` and `V.A.` (Various Artists), `No label`, and entries with `-` or `?` placeholders have no tag for the missing field.
+- [ ] **`index.html`** and the hub page have no entry tags, by design.
+
