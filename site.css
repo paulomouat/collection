@@ -19,7 +19,7 @@ h3 { font-size: 1.25rem; }
 a { color: #1a4fa0; text-decoration: none; }
 a:hover, a:focus-visible { text-decoration: underline; }
 ol, ul { text-align: left; }
-cd-year { color: var(--muted); }
+cd-label, cd-cat, cd-year { color: var(--muted); }
 .entries { list-style: none; margin: 0.75em 0; padding: 0; }
 .entries > li { margin-block: 0.35em; padding-left: 1.5em; text-indent: -1.5em; }
 .entries > li > ol { margin-block: 0.25em; text-indent: 0; }
