@@ -264,3 +264,17 @@ All `cd-ensemble` tags (check that each is a group, not a person):
 - [ ] **Entries left untagged.** `V/A`, `V.A.` (Various Artists) and the `No label` entry have no artist or label tag.
 - [ ] **`index.html`** and the hub page have no entry tags, by design.
 
+
+## 4. Styling observations after removing the commas
+
+The commas between `cd-label`, `cd-cat` and `cd-year` were removed, and `site.css` spaces the tags with `margin-inline-start: 0.5em` on `cd-cat` and `cd-year`. Each pair of tags is still separated by one ordinary space in the HTML.
+
+- [ ] **Check the gap.** The margin adds to the normal space, so the gap may look too wide. Lower it to about 0.25em if so, or raise it if it is too narrow.
+- [ ] **Placeholders may look odd.** Entries with missing data now read like `Erdenklang - -` or `Coil Graal CD 003 ?`, because the commas that framed the `-` and `?` are gone. If that looks wrong, hide the placeholder tags in CSS, or style them lighter than the other muted tags.
+- [ ] **Entries without a catalogue number** read `Virgin 1990`, with the label directly before the year. Check that they are still easy to read.
+- [ ] **Wrapping.** Long entries can break between the label, number and year because they are separated by spaces. Check the hanging indent still looks right when they wrap.
+- [ ] **Copy and paste.** Copying an entry now gives `ECM 2071 2009`, without commas. This is expected, but it differs from the text before the change.
+- [ ] **Pairs with an existing space.** Before the change, label and number were already joined by a space in the merged cases (`Alpha 028`). They now get the same spacing as the other pairs, so the old and new entries should look the same. Spot-check one of each.
+- [ ] **The comma before the label stays.** Entries still read `Artist, Title, Label Number Year`. Decide whether that remaining comma should go too, or whether the artist and title commas should also become styled gaps.
+- [ ] **Custom tags.** `cd-composer`, `cd-band`, `cd-ensemble`, `cd-performer`, `cd-name` and `cd-label`/`cd-cat`/`cd-year` are custom elements. Only `cd-label`, `cd-cat` and `cd-year` have styles so far. The others are unstyled, so nothing shows their boundaries yet. Style `cd-name` (for example italic) to make wrong title boundaries visible.
+- [ ] **Hand-typing new entries.** New CDs need all of the tags typed by hand to match the others. Consider generating the lists from a data file, as the `contempworks` project does, so nobody has to type them.
