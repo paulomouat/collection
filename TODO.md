@@ -260,6 +260,7 @@ All `cd-ensemble` tags (check that each is a group, not a person):
 - [ ] **Labels mis-tagged as performers.** `Touch`, `Mute`, `Staalplaat`, `Shitkatapult`, `Retortae` and a few more were fixed. Look for others.
 - [ ] **Missing commas in the data.** `Kraftwerk, Tour de France Soundtracks, Astralwerks, ASW 91708-2 2003` has no comma before the year. `Harmonia Mundi HMX 2907160.64,  1995, 1997` has a double space.
 - [ ] **Two-year entries.** `1984, 1999` is one `cd-year` tag where I assumed recording and release years. Check for entries where the first number is really a catalogue number.
-- [ ] **Entries left untagged.** `V/A` and `V.A.` (Various Artists), `No label`, and entries with `-` or `?` placeholders have no tag for the missing field.
+- [ ] **Placeholders.** `-` and `?` are tagged `cd-label`, `cd-cat` or `cd-year` by position (the tail is always label, number, year). Check that none sits in the wrong slot.
+- [ ] **Entries left untagged.** `V/A`, `V.A.` (Various Artists) and the `No label` entry have no artist or label tag.
 - [ ] **`index.html`** and the hub page have no entry tags, by design.
 
