@@ -1,33 +1,31 @@
-p {
-    font-family: Verdana, Arial, Helvetica;
-    font-size: 12pt;
+/* Composer index */
+header { background: var(--bg); border-bottom: 1px solid var(--rule); padding-block: 0.5rem; }
+header h1 { margin: 0 auto; font-size: 1.5rem; }
+.letters { display: flex; flex-wrap: wrap; gap: 0.25rem; padding-block: 0.5rem 0; }
+.letters a, .letters .empty {
+    min-width: 2rem; padding: 0.25rem 0.5rem; text-align: center;
+    border: 1px solid var(--rule); border-radius: 0.25rem;
 }
-q {
-    quotes: "“" "”" "‘" "’";
+.letters a:hover { background: var(--rule); text-decoration: none; }
+.letters .empty { color: var(--muted); opacity: 0.45; border-style: dashed; cursor: default; }
+.summary { margin: 0; color: var(--muted); }
+.count { color: var(--muted); font-variant-numeric: tabular-nums; }
+.count::before { content: "\00b7\00a0"; }
+section h2 { font-size: 1.5rem; margin: 1.5rem 0 0.5rem; border-bottom: 1px solid var(--rule); scroll-margin-top: 1rem; }
+a.top { font-size: 0.8125rem; font-weight: normal; margin-left: 0.75rem; }
+ul.composers { list-style: none; margin: 0; padding: 0; columns: 20rem; column-gap: 2rem; }
+ul.composers li { padding: 0.125rem 0; break-inside: avoid; }
+/* The A-Z bar only stays pinned when it fits on one row, so it never covers much of the screen. */
+@media (min-width: 66rem) {
+    header { position: sticky; top: 0; z-index: 1; }
+    section h2 { scroll-margin-top: 7rem; }
 }
-q:before {
-    content: open-quote;
+/* Larger tap targets on touch screens. */
+@media (pointer: coarse) {
+    .letters a, .letters .empty {
+        display: inline-flex; align-items: center; justify-content: center;
+        min-width: 2.75rem; min-height: 2.75rem;
+    }
+    ul.composers li { padding-block: 0.5rem; }
 }
-q:after {
-    content: close-quote;
-}
-th {
-    font-family: Verdana, Arial, Helvetica;
-    font-size: 12pt;
-    text-align: center;
-}
-td {
-    font-family: Verdana, Arial, Helvetica;
-    font-size: 12pt;
-    text-align: top;
-}
-span.bold {
-    font-family: Verdana, Arial, Helvetica;
-    font-size: 12pt;
-    font-weight: bold;
-}
-span.name_initial {
-    font-family: Verdana, Arial, Helvetica;
-    font-size: 16pt;
-    font-weight: bold;
-}
+@media print { header { position: static; } .letters, a.top { display: none; } }
