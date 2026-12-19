@@ -8,11 +8,11 @@ body {
     text-align: justify;
     overflow-wrap: break-word;
 }
-#content { max-width: 50rem; margin: 2rem auto; padding-inline: 1rem; }
+main { max-width: 50rem; margin: 2rem auto; padding-inline: 1rem; }
 h1, h2, h3, h4, h5, h6 { text-align: left; font-weight: normal; }
-h1 { font-size: 2rem; }
-h2 { font-size: 1.7rem; }
-h3 { font-size: 1.4rem; }
+h1 { font-size: 1.75rem; }
+h2 { font-size: 1.4rem; }
+h3 { font-size: 1.2rem; }
 a { color: #1a4fa0; text-decoration: none; }
 a:hover, a:focus-visible { text-decoration: underline; }
 ol, ul { text-align: left; }
