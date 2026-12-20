@@ -13,10 +13,6 @@ Only the entries whose `cd-*` tagging is a guess or does not fit the scheme. Tic
 The title (`cd-name`) ends where I guessed. Check each one, since a wrong boundary tags part of the title as an artist or a performer, or the other way round.
 
 `alpha-label.html`
-- [ ] François Couperin, Antoine Forqueray - Pièces de violes (Alpha 007)
-- [ ] Fodor, Schmitt, Wilms - Concertos hollandais pour piano (Alpha 052)
-- [ ] Girolamo Frescobaldi, Louis Couperin (Alpha 026)
-- [ ] Scarlatti - Soler, Sonatas per cimbalo & Fandango (Alpha 165)
 - [ ] Yedid Nefesh, Amant de mon âme (Alpha 511)
 - [ ] All'Improvviso - Ciaccone, Bergamasche & un po' di Follie (Alpha 512)
 - [ ] Ships Ahoy! - Songs of Wind, Water & Tide (Alpha 529)
@@ -25,20 +21,15 @@ The title (`cd-name`) ends where I guessed. Check each one, since a wrong bounda
 `jordi-savall.html`
 - [ ] Cancioneros del Siglo de Oro - Colombina, Palacio, Medinaceli, 1451-1595 (Alia Vox AV 9948)
 - [ ] Isabel I, Reina de Castilla (Alia Vox AVSA 9838)
-- [ ] Istanbul, Dimitrie Cantemir (Alia Vox AVSA 9870)
 - [ ] Jeanne d'Arc, Batailles & Prisons (Alia Vox AVSA 9891 A+B)
 - [ ] La Lira d'Espéria, La Vièle Médiévale (Alia Vox AVSA 9942)
 - [ ] La Lira d'Espéria II, Galicia (Alia Vox AVSA 9907)
 - [ ] El Canto de la Sibila II - Galicia, Castilla (Auvidis ES 9900)
 - [ ] El Cant de la Sibil-la - Mallorca, Valencia 1400-1560 (Alia Vox AVSA 9806)
-- [ ] Maestros del Siglo de Oro - Morales, Guerrero, Victoria (Alia Vox AVSA 9867 A/C)
 - [ ] El Nuevo Mundo, Folías Criollas (Alia Vox AVSA 9876)
 
 `medieval-renaissance.html`
-- [ ] Binchois, Lescurel - Chansons (Virgin 0946 3 49973 2 4)
-- [ ] Cantigas - Martin Codax, Jaufre Rudel, Dom Dinis (Harmonia Mundi HMX 2907378.79)
 - [ ] Minnesänger, Troubadours, Trouvères (Arte Nova 74321 58968 2)
 - [ ] Missa Gotica - Toulouse, Barcelona, Avignon, Apt (Zig Zag Territoires ZZT090601)
-- [ ] Venetian Music for Double Choir - Adriaan Willaert, Giovanni Gabrieli (Accent ACC 93101 D)
 - [ ] Laudes - Confréries d'Orient et d'Occident, L'état de transe, Laudes et Chants Soufis (Zig Zag Territoires ZZT 090901)
 - [ ] Anthonius Divitis/Antoine de Févin, Lux Perpetua Requiem, Organum, Marcel Pérès (Aeon AECD 1216): artist, title and performer
