@@ -7,7 +7,6 @@ Only the entries whose `cd-*` tagging is a guess or does not fit the scheme. Tic
 
 ## Problems in the source text
 
-- [ ] `electronic-instrumental.html`: Kraftwerk, Tour de France Soundtracks, Astralwerks, ASW 91708-2 2003. The original text has no comma before the year.
 - [ ] `medieval-renaissance.html`: John Dowland, Complete Lute Works (box 5CD), Paul O'Dette, Harmonia Mundi HMX 2907160.64, 1995, 1997. The original text had a double space, and the first year was separate from the second.
 
 ## Titles I tagged by hand from a guess
