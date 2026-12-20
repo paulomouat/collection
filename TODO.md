@@ -1,50 +1,49 @@
-# TODO: review of guessed tagging
+# TODO: entries to check
 
-Open items for the `cd-*` tags on the root pages. Nothing here is verified against the CDs. Tick an item off once it is checked and, if needed, corrected in the HTML.
+Only the entries whose `cd-*` tagging is a guess or does not fit the scheme. Tick one off once it is checked and, if needed, corrected in the HTML.
 
-## Current tag scheme
+## Structure does not fit the scheme
 
-Each entry is a list item with these tags, separated by one space (no commas). `site.css` adds `margin-inline-start: 0.5em` to every tag except the first, and mutes `cd-label`, `cd-cat` and `cd-year`.
+- [ ] `medieval-renaissance.html`: Perotin, The Hilliard Ensemble, ECM 1385, 1989. There is no title, so the entry has a `cd-artist` and a `cd-performer` but no `cd-name`.
+- [ ] `baroque-classical-romantic.html`: Music By Bach's Students, Kirnberger/Goldberg/Abel/Krebs/Müthel, Glossa GCD 2K0802. The composers come after the title and are tagged `cd-composer`, the only use of that tag.
+- [ ] `medieval-renaissance.html`: The play of Daniel, The Dufay Collective, HMU 907479, 2008. The text has a catalogue number but no label, so there is no `cd-label`.
 
-`<cd-artist>` `<cd-name>` `<cd-performer>` `<cd-label>` `<cd-cat>` `<cd-year>`
+## Problems in the source text
 
-- `cd-artist`: every name before the title (composer, band, solo artist, several artists). This is settled; the old band, composer, ensemble and solo-artist guesses no longer matter.
-- `cd-performer`: one tag per entry around all credited performers after the title.
-- `cd-composer`: used only in one entry (see below).
-- Placeholders `-` and `?` are tagged `cd-label`, `cd-cat` or `cd-year` by position.
+- [ ] `electronic-instrumental.html`: Kraftwerk, Tour de France Soundtracks, Astralwerks, ASW 91708-2 2003. The original text has no comma before the year.
+- [ ] `medieval-renaissance.html`: John Dowland, Complete Lute Works (box 5CD), Paul O'Dette, Harmonia Mundi HMX 2907160.64, 1995, 1997. The original text had a double space, and the first year was separate from the second.
 
-## 1. Where the title ends and the performers begin
+## Titles I tagged by hand from a guess
 
-- [ ] **Titles that contain commas.** The title (`cd-name`) is the second field, or the first in the "Various composers" sections. It continues over following fields only if they start with a digit or a lowercase letter, or while a parenthesis is open. A title such as `Minnesänger, Troubadours, Trouvères` may still be cut short, and its leftover words tagged as performers. About 40 entries. I fixed 24 by hand in `alpha-label.html`, `jordi-savall.html` and `medieval-renaissance.html`, and there may be more.
-- [ ] **Title-first entries outside the "Various composers" sections.** These can have a performer tagged as the title. I fixed `Mirangula - Georgian folk songs` and `Misa Criolla - Misa Flamenca` on `jazz-world-acoustic.html`. There may be others.
-- [ ] **Composer first in the "Various composers" sections.** I fixed `Anthonius Divitis/Antoine de Févin` and `Guillaume IX d'Aquitaine`. Other entries may have a composer where I tagged the title.
-- [ ] **`cd-composer`.** `Music By Bach's Students` lists its composers after the title (`Kirnberger/Goldberg/Abel/Krebs/Müthel`), so they are `cd-composer`. It is the only use of that tag. Decide whether to keep the tag or use `cd-performer` or plain text.
-- [ ] **Performer tag boundaries.** The `/`, `,`, `&`, `+`, ` - ` and `with` between performers are inside the tag. So are leftovers such as `/etc` and a trailing ` ?`. Notes such as `(pack 2CD)` or `(Romanesca)` stay outside. Check the boundaries when the tag is styled.
+The title (`cd-name`) ends where I guessed. Check each one, since a wrong boundary tags part of the title as an artist or a performer, or the other way round.
 
-## 2. Labels and catalogue numbers
+`alpha-label.html`
+- [ ] François Couperin, Antoine Forqueray - Pièces de violes (Alpha 007)
+- [ ] Fodor, Schmitt, Wilms - Concertos hollandais pour piano (Alpha 052)
+- [ ] Girolamo Frescobaldi, Louis Couperin (Alpha 026)
+- [ ] Scarlatti - Soler, Sonatas per cimbalo & Fandango (Alpha 165)
+- [ ] Yedid Nefesh, Amant de mon âme (Alpha 511)
+- [ ] All'Improvviso - Ciaccone, Bergamasche & un po' di Follie (Alpha 512)
+- [ ] Ships Ahoy! - Songs of Wind, Water & Tide (Alpha 529)
+- [ ] Guillaume IX d'Aquitaine, Las Cansos del Coms de Peitieus (Alpha 505): artist and title
 
-- [ ] **Label or catalogue prefix?** Where a label name repeats in front of its own number, the name is also part of the catalogue number: `Kvitnu` / `Kvitnu 58`, `Line` / `Line 064`, `Mego`, `Dorobo`, `Neos`, `Minus`, `Ash International` / `Ash 1.7`, `Hat Hut` / `ezz-thetics 1016`. Other labels were split by a rule (the first all-caps or numeric word starts the catalogue number), for example `Alia Vox AV 9812`, `Astree Naive ES 9931`, `Opus 111 OPS 30-102`. Check any entry where the label looks wrong.
-- [ ] **Labels mis-tagged as performers.** `Touch`, `Mute`, `Staalplaat`, `Shitkatapult` and `Retortae` were fixed by hand. Look for others.
-- [ ] **No label in the text.** `The play of Daniel, The Dufay Collective, HMU 907479` has a catalogue number but no label, so there is no `cd-label`.
-- [ ] **Placeholders.** Check that no `-` or `?` sits in the wrong slot (the tail is always label, number, year).
-- [ ] **Two-year entries.** `1984, 1999` is one `cd-year` tag, assuming recording and release years. Check for entries where the first number is really a catalogue number.
+`jordi-savall.html`
+- [ ] Cancioneros del Siglo de Oro - Colombina, Palacio, Medinaceli, 1451-1595 (Alia Vox AV 9948)
+- [ ] Isabel I, Reina de Castilla (Alia Vox AVSA 9838)
+- [ ] Istanbul, Dimitrie Cantemir (Alia Vox AVSA 9870)
+- [ ] Jeanne d'Arc, Batailles & Prisons (Alia Vox AVSA 9891 A+B)
+- [ ] La Lira d'Espéria, La Vièle Médiévale (Alia Vox AVSA 9942)
+- [ ] La Lira d'Espéria II, Galicia (Alia Vox AVSA 9907)
+- [ ] El Canto de la Sibila II - Galicia, Castilla (Auvidis ES 9900)
+- [ ] El Cant de la Sibil-la - Mallorca, Valencia 1400-1560 (Alia Vox AVSA 9806)
+- [ ] Maestros del Siglo de Oro - Morales, Guerrero, Victoria (Alia Vox AVSA 9867 A/C)
+- [ ] El Nuevo Mundo, Folías Criollas (Alia Vox AVSA 9876)
 
-## 3. Data problems found along the way
-
-- [ ] `Kraftwerk, Tour de France Soundtracks, Astralwerks, ASW 91708-2 2003` had no comma before the year in the original text.
-- [ ] `Harmonia Mundi HMX 2907160.64,  1995, 1997` had a double space and the year split across two fields.
-- [ ] Entries left untagged by design: the hub page `medieval-renaissance-baroque-classical-romantic.html`, the `TBD` placeholders on `pop-mainstream.html` and `soundtracks.html`, and the nested track lists inside box-set entries.
-
-## 4. Styling
-
-- [ ] **Readability without commas.** Entries read `Artist Title Performer Label Number Year`, with only spacing and the muted colour to tell the fields apart. Check that they are still easy to scan. Styling `cd-name` (italic) and `cd-artist` (bold or a different colour) would help. Only `cd-label`, `cd-cat` and `cd-year` have colours so far.
-- [ ] **Titles and performers run together.** A title such as `Concertos for Flute` is now followed directly by a performer. Check for entries where the boundary is hard to see. This also shows up wrong title boundaries (see section 1).
-- [ ] **Gap size.** The margin adds to the normal space between tags, so the gap may look too wide. Lower it to about 0.25em if so.
-- [ ] **Placeholders may look odd.** Entries with missing data read like `Erdenklang - -` or `Coil Graal CD 003 ?`. Hide or lighten the placeholder tags in CSS if that looks wrong.
-- [ ] **Wrapping.** Long entries can break between tags. Check that the hanging indent still looks right when they wrap.
-- [ ] **Copy and paste.** Copying an entry gives the fields separated by spaces, without commas.
-- [ ] **Custom tags.** All `cd-*` tags are custom elements with no built-in meaning. A hyphen in the name keeps them valid HTML.
-
-## 5. Maintenance
-
-- [ ] **Hand-typing new entries.** New CDs need all the tags typed by hand to match the others. Consider generating the lists from a data file, as the `contempworks` project does, so nobody has to type them.
+`medieval-renaissance.html`
+- [ ] Binchois, Lescurel - Chansons (Virgin 0946 3 49973 2 4)
+- [ ] Cantigas - Martin Codax, Jaufre Rudel, Dom Dinis (Harmonia Mundi HMX 2907378.79)
+- [ ] Minnesänger, Troubadours, Trouvères (Arte Nova 74321 58968 2)
+- [ ] Missa Gotica - Toulouse, Barcelona, Avignon, Apt (Zig Zag Territoires ZZT090601)
+- [ ] Venetian Music for Double Choir - Adriaan Willaert, Giovanni Gabrieli (Accent ACC 93101 D)
+- [ ] Laudes - Confréries d'Orient et d'Occident, L'état de transe, Laudes et Chants Soufis (Zig Zag Territoires ZZT 090901)
+- [ ] Anthonius Divitis/Antoine de Févin, Lux Perpetua Requiem, Organum, Marcel Pérès (Aeon AECD 1216): artist, title and performer
