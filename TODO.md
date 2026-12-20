@@ -12,12 +12,6 @@ Only the entries whose `cd-*` tagging is a guess or does not fit the scheme. Tic
 
 The title (`cd-name`) ends where I guessed. Check each one, since a wrong boundary tags part of the title as an artist or a performer, or the other way round.
 
-`alpha-label.html`
-- [ ] Yedid Nefesh, Amant de mon âme (Alpha 511)
-- [ ] All'Improvviso - Ciaccone, Bergamasche & un po' di Follie (Alpha 512)
-- [ ] Ships Ahoy! - Songs of Wind, Water & Tide (Alpha 529)
-- [ ] Guillaume IX d'Aquitaine, Las Cansos del Coms de Peitieus (Alpha 505): artist and title
-
 `jordi-savall.html`
 - [ ] Cancioneros del Siglo de Oro - Colombina, Palacio, Medinaceli, 1451-1595 (Alia Vox AV 9948)
 - [ ] Isabel I, Reina de Castilla (Alia Vox AVSA 9838)
