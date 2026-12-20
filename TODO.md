@@ -295,3 +295,14 @@ All credited performers after the title (soloists, conductors, ensembles, bands)
 - [ ] **Separators inside the tag.** The `/`, `,`, `&`, `+`, ` - ` and `with` between names are inside the tag. Leftover text such as `/etc` and a trailing ` ?` is also inside it. Check that the tag boundaries look right when it is styled.
 - [ ] **Parentheses.** Notes such as `(pack 2CD)` or `(Romanesca)` after a performer name stay outside the tag.
 - [ ] **`cd-composer`** is used only for the composers listed after the title in one entry. Decide whether to keep the tag.
+
+## 7. Update: no commas between tags
+
+The commas between all tags in an entry are gone (`<cd-artist>`, `<cd-name>`, `<cd-performer>`, `<cd-label>`, `<cd-cat>`, `<cd-year>`). Each tag is separated by one space in the HTML, and `site.css` adds `margin-inline-start: 0.5em` to `cd-name`, `cd-performer`, `cd-label`, `cd-cat` and `cd-year`. The first tag in an entry has no margin.
+
+- [ ] **Readability.** Entries now read `Artist Title Performer Label Number Year` with only spacing and the muted colour to tell the fields apart. Check that it is still easy to scan. Styling `cd-name` (italic) and `cd-artist` (bold or a different colour) would help.
+- [ ] **Titles and performers run together.** With no commas, a title such as `Concertos for Flute` is followed directly by a performer. Check for entries where the boundary is hard to see.
+- [ ] **`V/A`, `V.A.` and `No label`** are now tagged `cd-artist` and `cd-label`, so the gaps stay consistent.
+- [ ] **`No code`** (the Ryoji Ikeda DVD) is tagged `cd-cat`.
+- [ ] **The Namlook/Schulze entries** (`The dark side of the Moog 4` and `5`) had a missing space after a comma in the data. It is now gone with the other commas.
+- [ ] **Copy and paste.** Copying an entry gives the fields separated by spaces, without commas.
