@@ -21,7 +21,7 @@ a:hover, a:focus-visible { text-decoration: underline; }
 ol, ul { text-align: left; }
 cd-artist { font-weight: bold; }
 cd-label, cd-cat, cd-year { color: var(--muted); }
-cd-name, cd-performer, cd-label, cd-cat, cd-year { margin-inline-start: 0.9em; }
+cd-name, cd-performer, cd-label, cd-cat, cd-year { margin-inline-start: 0.75em; }
 .entries > li > :first-child { margin-inline-start: 0; }
 .entries { list-style: none; margin: 0.75em 0; padding: 0; }
 .entries > li { margin-block: 0.35em; padding-left: 1.5em; text-indent: -1.5em; }
