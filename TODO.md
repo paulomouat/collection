@@ -4,7 +4,6 @@ Only the entries whose `cd-*` tagging is a guess or does not fit the scheme. Tic
 
 ## Structure does not fit the scheme
 
-- [ ] `baroque-classical-romantic.html`: Music By Bach's Students, Kirnberger/Goldberg/Abel/Krebs/Müthel, Glossa GCD 2K0802. The composers come after the title and are tagged `cd-composer`, the only use of that tag.
 - [ ] `medieval-renaissance.html`: The play of Daniel, The Dufay Collective, HMU 907479, 2008. The text has a catalogue number but no label, so there is no `cd-label`.
 
 ## Problems in the source text
