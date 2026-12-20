@@ -1,0 +1,37 @@
+/* Stylesheet for the root pages (contempworks/ has its own). Derived from the SeeSkin TWiki theme (2003). */
+:root { color-scheme: light dark; --muted: #5c5c63; }
+body {
+    margin: 0;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1rem;
+    line-height: 1.5;
+    text-align: justify;
+    overflow-wrap: break-word;
+}
+main { max-width: 50rem; margin: 2rem auto; padding-inline: 1rem; }
+h1, h2, h3, h4, h5, h6 { text-align: left; font-weight: 600; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+h1, h2, h3, h4, h5, h6 { margin-block-end: 0.25em; }
+h1 + p, h2 + p, h3 + p { margin-block-start: 0; }
+.group { font-weight: bold; }
+h1 { font-size: 1.75rem; }
+h2 { font-size: 1.5rem; }
+h3 { font-size: 1.25rem; }
+a { color: #1a4fa0; text-decoration: none; }
+a:hover, a:focus-visible { text-decoration: underline; }
+ol, ul { text-align: left; }
+cd-artist { font-weight: bold; }
+cd-label, cd-cat, cd-year { color: var(--muted); }
+cd-label, cd-cat, cd-year { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; font-size: 0.875em; font-variant-numeric: tabular-nums; }
+cd-name, cd-performer { margin-inline-start: 0.4em; }
+cd-cat, cd-year { margin-inline-start: 0.2em; }
+cd-label { margin-inline-start: 0.75em; }
+.entries > li > :first-child { margin-inline-start: 0; }
+.entries { list-style: none; margin: 0.75em 0; padding: 0; }
+.entries > li { margin-block: 0.35em; padding-left: 1.5em; text-indent: -1.5em; }
+.entries > li > ol { margin-block: 0.25em; text-indent: 0; }
+@media (prefers-color-scheme: dark) {
+    :root { --muted: #a3a3ab; }
+    body { background: #16171a; color: #e8e6e1; }
+    a { color: #8ab4f8; }
+}
+@media print { a { color: inherit; } }
