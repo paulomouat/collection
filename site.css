@@ -21,6 +21,7 @@ a:hover, a:focus-visible { text-decoration: underline; }
 ol, ul { text-align: left; }
 cd-artist { font-weight: bold; }
 cd-label, cd-cat, cd-year { color: var(--muted); }
+cd-label, cd-cat, cd-year { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; font-size: 0.875em; font-variant-numeric: tabular-nums; }
 cd-name, cd-performer, cd-label, cd-cat, cd-year { margin-inline-start: 0.75em; }
 .entries > li > :first-child { margin-inline-start: 0; }
 .entries { list-style: none; margin: 0.75em 0; padding: 0; }
