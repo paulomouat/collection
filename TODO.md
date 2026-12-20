@@ -12,16 +12,6 @@ Only the entries whose `cd-*` tagging is a guess or does not fit the scheme. Tic
 
 The title (`cd-name`) ends where I guessed. Check each one, since a wrong boundary tags part of the title as an artist or a performer, or the other way round.
 
-`jordi-savall.html`
-- [ ] Cancioneros del Siglo de Oro - Colombina, Palacio, Medinaceli, 1451-1595 (Alia Vox AV 9948)
-- [ ] Isabel I, Reina de Castilla (Alia Vox AVSA 9838)
-- [ ] Jeanne d'Arc, Batailles & Prisons (Alia Vox AVSA 9891 A+B)
-- [ ] La Lira d'Espéria, La Vièle Médiévale (Alia Vox AVSA 9942)
-- [ ] La Lira d'Espéria II, Galicia (Alia Vox AVSA 9907)
-- [ ] El Canto de la Sibila II - Galicia, Castilla (Auvidis ES 9900)
-- [ ] El Cant de la Sibil-la - Mallorca, Valencia 1400-1560 (Alia Vox AVSA 9806)
-- [ ] El Nuevo Mundo, Folías Criollas (Alia Vox AVSA 9876)
-
 `medieval-renaissance.html`
 - [ ] Minnesänger, Troubadours, Trouvères (Arte Nova 74321 58968 2)
 - [ ] Missa Gotica - Toulouse, Barcelona, Avignon, Apt (Zig Zag Territoires ZZT090601)
