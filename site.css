@@ -19,6 +19,8 @@ h3 { font-size: 1.25rem; }
 a { color: #1a4fa0; text-decoration: none; }
 a:hover, a:focus-visible { text-decoration: underline; }
 ol, ul { text-align: left; }
+cd-artist { font-weight: bold; }
+cd-name { font-style: italic; }
 cd-label, cd-cat, cd-year { color: var(--muted); }
 cd-name, cd-performer, cd-label, cd-cat, cd-year { margin-inline-start: 0.5em; }
 .entries > li > :first-child { margin-inline-start: 0; }
