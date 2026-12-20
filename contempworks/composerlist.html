@@ -9,7 +9,10 @@
 </head>
 <body>
 <header id="top">
+<div class="header-row">
 <h1>Alphabetical list of composers</h1>
+<input type="search" id="search" class="search" placeholder="Search all works" aria-label="Search all works by all composers" autocomplete="off">
+</div>
 <nav class="letters" aria-label="Jump to letter">
 <a href="#A">A</a>
 <a href="#B">B</a>
@@ -40,6 +43,12 @@
 </nav>
 </header>
 <main>
+<div id="results" class="results" hidden>
+<p id="results-summary" class="summary" aria-live="polite"></p>
+<ul id="results-list" class="result-list"></ul>
+<button type="button" id="results-more" class="more" hidden>Show more</button>
+</div>
+<div id="browse">
 <p class="summary">4,218 entries by 405 composers</p>
 <section>
 <h2 id="A">A <a class="top" href="#top">back to top</a></h2>
@@ -571,6 +580,105 @@
 <li><a href="zinsstaggerard.html">Zinsstag, Gérard</a> <span class="dates">(1941-)</span> <span class="count" title="4 entries">4<span class="visually-hidden"> entries</span></span></li>
 </ul>
 </section>
+</div>
 </main>
+<script>
+(function () {
+    var input = document.getElementById("search");
+    var browse = document.getElementById("browse");
+    var results = document.getElementById("results");
+    var summary = document.getElementById("results-summary");
+    var list = document.getElementById("results-list");
+    var more = document.getElementById("results-more");
+    var PAGE = 50, PER_COMPOSER = 5;
+    var folds = {"ł": "l", "đ": "d", "ø": "o", "æ": "ae", "œ": "oe", "ß": "ss"};
+    var loading = null, matches = [], shown = 0, query = "";
+
+    function fold(text) {
+        return text.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase()
+            .replace(/[łđøæœß]/g, function (c) { return folds[c]; });
+    }
+
+    function load() {
+        if (!loading) {
+            loading = new Promise(function (resolve, reject) {
+                var script = document.createElement("script");
+                script.src = "search-index.js";
+                script.onload = function () { resolve(window.SEARCH_INDEX); };
+                script.onerror = function () { loading = null; reject(); };
+                document.head.appendChild(script);
+            });
+        }
+        return loading;
+    }
+
+    function plural(n, one, many) { return n.toLocaleString() + " " + (n === 1 ? one : many); }
+
+    function render(count) {
+        var end = Math.min(matches.length, shown + count);
+        for (; shown < end; shown++) {
+            var match = matches[shown];
+            var item = document.createElement("li");
+            var link = document.createElement("a");
+            link.href = match.page + "?q=" + encodeURIComponent(query);
+            link.textContent = match.label;
+            item.appendChild(link);
+            var titles = document.createElement("ul");
+            match.titles.slice(0, PER_COMPOSER).forEach(function (title) {
+                var li = document.createElement("li");
+                li.textContent = title;
+                titles.appendChild(li);
+            });
+            if (match.titles.length > PER_COMPOSER) {
+                var rest = document.createElement("li");
+                rest.className = "rest";
+                rest.textContent = "and " + (match.titles.length - PER_COMPOSER) + " more";
+                titles.appendChild(rest);
+            }
+            item.appendChild(titles);
+            list.appendChild(item);
+        }
+        more.hidden = shown >= matches.length;
+    }
+
+    function search(index) {
+        var raw = input.value;
+        var terms = fold(raw).split(/\s+/).filter(Boolean);
+        list.textContent = "";
+        matches = [];
+        shown = 0;
+        query = raw.trim();
+        if (!terms.length) {
+            results.hidden = true;
+            browse.hidden = false;
+            return;
+        }
+        var works = 0;
+        index.forEach(function (composer) {
+            var titles = [];
+            composer[2].forEach(function (work) {
+                if (terms.every(function (term) { return work[1].indexOf(term) !== -1; })) titles.push(work[0]);
+            });
+            if (titles.length) {
+                works += titles.length;
+                matches.push({label: composer[0], page: composer[1], titles: titles});
+            }
+        });
+        browse.hidden = true;
+        results.hidden = false;
+        summary.textContent = matches.length
+            ? plural(works, "work", "works") + " by " + plural(matches.length, "composer", "composers")
+            : "No matching works.";
+        render(PAGE);
+    }
+
+    input.addEventListener("input", function () {
+        if (!input.value.trim()) { search([]); return; }
+        load().then(search, function () { summary.textContent = "The search index could not be loaded."; results.hidden = false; });
+    });
+    input.addEventListener("focus", function () { load().catch(function () {}); });
+    more.addEventListener("click", function () { render(PAGE); });
+})();
+</script>
 </body>
 </html>

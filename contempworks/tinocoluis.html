@@ -9,8 +9,13 @@
 </head>
 <body>
 <header class="composer">
+<div class="header-row">
+<div class="header-titles">
 <h1>Luis Tinoco <span class="dates">(1969-)</span></h1>
 <a href="composerlist.html">All composers</a>
+</div>
+<input type="search" id="filter" class="filter" placeholder="Filter this page" aria-label="Filter works on this page" autocomplete="off">
+</div>
 </header>
 <main>
 <article class="work">
@@ -46,6 +51,33 @@
 <div>Etcetera KTC 1399 (2010)</div>
 </div>
 </article>
+<p id="no-matches" class="no-matches" hidden>No matching works.</p>
 </main>
+<script>
+(function () {
+    var input = document.getElementById("filter");
+    var works = Array.prototype.slice.call(document.querySelectorAll(".work"));
+    var none = document.getElementById("no-matches");
+    var folds = {"ł": "l", "đ": "d", "ø": "o", "æ": "ae", "œ": "oe", "ß": "ss"};
+    function fold(text) {
+        return text.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase()
+            .replace(/[łđøæœß]/g, function (c) { return folds[c]; });
+    }
+    var texts = works.map(function (work) { return fold(work.textContent.replace(/\s+/g, " ")); });
+    function apply() {
+        var terms = fold(input.value).split(/\s+/).filter(Boolean);
+        var shown = 0;
+        works.forEach(function (work, i) {
+            var match = terms.every(function (term) { return texts[i].indexOf(term) !== -1; });
+            work.hidden = !match;
+            if (match) shown++;
+        });
+        none.hidden = shown > 0;
+    }
+    input.addEventListener("input", apply);
+    var start = new URLSearchParams(location.search).get("q");
+    if (start) { input.value = start; apply(); }
+})();
+</script>
 </body>
 </html>

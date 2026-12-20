@@ -5,9 +5,24 @@ header.composer {
     padding-block: 1rem;
 }
 header.composer > * { display: block; }
+header.composer > .header-row { display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+.header-titles > * { display: block; }
 header.composer h1 { margin: 0; font-size: 1.75rem; line-height: 1.2; }
 header.composer .dates { color: inherit; opacity: 0.85; font-size: 0.85em; }
 header.composer a { color: var(--on-accent); font-size: 0.875rem; margin-top: 0.25rem; }
+header.composer .filter {
+    flex: 0 1 20rem;
+    min-width: 12rem;
+    padding: 0.4rem 0.6rem;
+    font: inherit;
+    font-size: 0.9375rem;
+    color: var(--fg);
+    background: var(--bg);
+    border: 1px solid var(--rule);
+    border-radius: 4px;
+}
+.no-matches { color: var(--muted); padding-block: 1rem; }
+.work[hidden], .no-matches[hidden] { display: none; }
 .work {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
@@ -28,6 +43,6 @@ header.composer a { color: var(--on-accent); font-size: 0.875rem; margin-top: 0.
 @media print {
     :root { --bg: #fff; --fg: #000; --muted: #333; --accent: #fff; --on-accent: #000; }
     header.composer { border-bottom: 2px solid #000; }
-    header.composer a { display: none; }
+    header.composer a, header.composer .filter { display: none; }
     .work { break-inside: avoid; }
 }
