@@ -278,3 +278,11 @@ The commas between `cd-label`, `cd-cat` and `cd-year` were removed, and `site.cs
 - [ ] **The comma before the label stays.** Entries still read `Artist, Title, Label Number Year`. Decide whether that remaining comma should go too, or whether the artist and title commas should also become styled gaps.
 - [ ] **Custom tags.** `cd-composer`, `cd-band`, `cd-ensemble`, `cd-performer`, `cd-name` and `cd-label`/`cd-cat`/`cd-year` are custom elements. Only `cd-label`, `cd-cat` and `cd-year` have styles so far. The others are unstyled, so nothing shows their boundaries yet. Style `cd-name` (for example italic) to make wrong title boundaries visible.
 - [ ] **Hand-typing new entries.** New CDs need all of the tags typed by hand to match the others. Consider generating the lists from a data file, as the `contempworks` project does, so nobody has to type them.
+
+## 5. Update: first-position names now use `cd-artist`
+
+Every name before the title (the composer, band or solo artist at the start of an entry, about 990 entries) is now tagged `cd-artist`, whatever it was before (`cd-composer`, `cd-band`, `cd-performer` or `cd-ensemble`). `Perotin`, which has no title, is also `cd-artist`.
+
+- `cd-composer`, `cd-band`, `cd-ensemble` and `cd-performer` now only appear **after** the title, on credited performers and, in a few entries, on composers listed after the title (the `Kirnberger/Goldberg/…` entry).
+- Sections 1 and 2 above list names classified as band, performer or ensemble. Where those names appear first in an entry, the classification no longer shows in the tags. The checks still matter for names after the title, and if you later want the distinction back at the start of entries.
+- [ ] Decide whether `cd-composer` and `cd-band` are still needed at all. Entries on the classical pages that list composers after the title are the only remaining `cd-composer` uses.
