@@ -286,3 +286,12 @@ Every name before the title (the composer, band or solo artist at the start of a
 - `cd-composer`, `cd-band`, `cd-ensemble` and `cd-performer` now only appear **after** the title, on credited performers and, in a few entries, on composers listed after the title (the `Kirnberger/Goldberg/…` entry).
 - Sections 1 and 2 above list names classified as band, performer or ensemble. Where those names appear first in an entry, the classification no longer shows in the tags. The checks still matter for names after the title, and if you later want the distinction back at the start of entries.
 - [ ] Decide whether `cd-composer` and `cd-band` are still needed at all. Entries on the classical pages that list composers after the title are the only remaining `cd-composer` uses.
+
+## 6. Update: one `cd-performer` tag per entry
+
+All credited performers after the title (soloists, conductors, ensembles, bands) are now wrapped in a **single** `cd-performer` tag per entry, including the separators between names. For example `<cd-performer>Marco Beasley/Guido Morini/Accordone</cd-performer>` and `<cd-performer>Kate Clark, Nigel North</cd-performer>`. No entry has more than one `cd-performer`. `cd-ensemble` and `cd-band` no longer appear anywhere.
+
+- Sections 1 and 2 above (band or performer, ensemble or performer) are now historical. The distinction is no longer in the markup, so those checks only matter if you bring the separate tags back.
+- [ ] **Separators inside the tag.** The `/`, `,`, `&`, `+`, ` - ` and `with` between names are inside the tag. Leftover text such as `/etc` and a trailing ` ?` is also inside it. Check that the tag boundaries look right when it is styled.
+- [ ] **Parentheses.** Notes such as `(pack 2CD)` or `(Romanesca)` after a performer name stay outside the tag.
+- [ ] **`cd-composer`** is used only for the composers listed after the title in one entry. Decide whether to keep the tag.
